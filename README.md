@@ -1,16 +1,22 @@
-## Hi there 👋
+# ⚡ bota-rabbit – Pracrice Coding ⚡  
 
-<!--
-**bota-rabbit/bota-rabbit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+人生周回遅れでこの世界に飛び込んだ。  
+コードはまだ拙い…でも、前へ進むソースは止まらない。  
+学習はLIVE、GitHubはステージ、バグはブーイング。  
+それでも書く。倒れても立つ。そしてエラーに倒される。
+  
+人生まだアンコール中。
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 Skills
+- Python – メイン
+- Django – 重たい歪み  
+- Flask – 軽めのクランチ  
+- HTML / CSS – かっこよくキメたい
+- GitHub – 学習記録管理
+
+コードも人生も未完成。だからこそ伸びしろは無限。ただし寿命は有限。
+
+なにもわからねえ……
+人生もコードもよぉ……
